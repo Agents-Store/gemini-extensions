@@ -1,0 +1,37 @@
+{
+  "SessionStart": [
+    {
+      "matcher": "startup|resume|clear|compact",
+      "hooks": [
+        {
+          "type": "command",
+          "command": "bash \"${extensionPath}/hooks/session-start.sh\"",
+          "timeout": 10000
+        }
+      ]
+    }
+  ],
+  "AfterTool": [
+    {
+      "matcher": "Skill",
+      "hooks": [
+        {
+          "type": "command",
+          "command": "bash \"${extensionPath}/hooks/skill-reminder.sh\"",
+          "timeout": 10000
+        }
+      ]
+    }
+  ],
+  "BeforeAgent": [
+    {
+      "hooks": [
+        {
+          "type": "command",
+          "command": "bash \"${extensionPath}/hooks/quick-prefix.sh\"",
+          "timeout": 10000
+        }
+      ]
+    }
+  ]
+}
