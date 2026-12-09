@@ -14,7 +14,7 @@ Canonical source: https://github.com/agents-store/claude-public-plugins/tree/mai
 ## Commands
 
 - `/add` — Add a library skill to a project - writes the entry into .agents-store-skills.json (sorted, unique) and runs the sync
-- `/publish` — Publish a skill folder to a shelf of the skills registry through the skills repository (git push), with a client-name guard and a rebase on a rejected push
-- `/setup` — Set up this machine for a SkillHub registry - check node, npm and the agents-store CLI, write the machine config, explain how to store a key, and run whoami
+- `/publish` — Publish a skill folder to a shelf of the skills registry through the skills repository (a signed git commit and push), with a client-name guard and a rebase on a rejected push
+- `/setup` — Set up this machine for a SkillHub registry - check node, npm and the agents-store CLI, write the machine config, report the signing key of the publish, explain how to store a key, and run whoami
 - `/status` — Read-only report of a project's library skills - config, who the key belongs to, installed versions, available updates, local changes and unlisted library skills
-- `/sync` — Install and update the library skills a project lists in .agents-store-skills.json; the project's own skills are never touched
+- `/sync` — Install and update the library skills a project lists in .agents-store-skills.json, showing what each update changes; the project's own skills are never touched
