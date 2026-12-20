@@ -30,5 +30,17 @@
         }
       ]
     }
+  ],
+  "AfterTool": [
+    {
+      "matcher": "Bash",
+      "hooks": [
+        {
+          "type": "command",
+          "command": "bash \"${extensionPath}/hooks/guard-bash.sh\"",
+          "timeout": 15000
+        }
+      ]
+    }
   ]
 }
