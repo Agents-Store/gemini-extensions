@@ -1,6 +1,6 @@
 # nocodb-dev
 
-> NocoDB schema development plugin. Meta API v3 via curl and MCP (schema tools on Cloud/licensed, called by name on /mcp) — tables, fields (35 types), views (9 types), filters, sorts, hooks (HookV3), comments, scripts, dashboards & widgets, workflows, documents, plus workspaces / members / teams / tokens. Bundles both Data API and Meta API OpenAPI specs.
+> NocoDB schema development plugin. Meta API v3 via curl and MCP (schema tools on Cloud/licensed, called by name on /mcp) — tables, fields (36 types), views (9 types), filters, sorts, hooks (HookV3), comments, scripts, dashboards & widgets, workflows, documents, plus workspaces / members / teams / tokens. Bundles both Data API and Meta API OpenAPI specs.
 
 Canonical source: https://github.com/agents-store/claude-public-plugins/tree/main/plugins/nocodb-dev
 
@@ -38,7 +38,7 @@ Canonical source: https://github.com/agents-store/claude-public-plugins/tree/mai
 - "schema design walkthrough"
 - "NocoDB dev scenarios"
 
-- **field-management** — Create, update and delete NocoDB fields across all 35 types, including select options, formulas, links with lookups and rollups, attachments, barcode and button fields, plus safe type changes and deletes. Use when a NocoDB table needs a new or changed column. Creating the table itself is table-management, hiding or ordering columns in a view is view-management.
+- **field-management** — Create, update and delete NocoDB fields across all 36 types, including select options, formulas, links with lookups and rollups, attachments, barcode and button fields, plus safe type changes and deletes. Use when a NocoDB table needs a new or changed column. Creating the table itself is table-management, hiding or ordering columns in a view is view-management.
 - **mcp-patterns** — NocoDB MCP for schema-development work — what the server lists directly, which schema tools need listTools/callTool (/mcp-discovery and servers before 2026.10.1), and the Community vs Cloud/licensed contract. Use when:
 - "what MCP tools can I use for schema?"
 - "can MCP create tables / fields / views?"
@@ -86,7 +86,7 @@ Canonical source: https://github.com/agents-store/claude-public-plugins/tree/mai
 
 - `/add-relation` — Set up a Link between two NocoDB tables, optionally with a Lookup
 - `/add-webhook` — Configure a NocoDB webhook (HookV3) on a table
-- `/create-field` — Add a field of any of the 35 supported types to a NocoDB table
+- `/create-field` — Add a field of any of the 36 supported types to a NocoDB table
 - `/create-table` — Create a new NocoDB table with optional initial fields
 - `/create-view` — Create a Grid / Form / Gallery / Kanban / Calendar / Map / Gantt / Timeline / List view
 - `/list-fields` — List all fields on a NocoDB table with their types
