@@ -1,0 +1,14 @@
+{
+  "BeforeTool": [
+    {
+      "matcher": "Bash|Write|Edit|MultiEdit|NotebookEdit",
+      "hooks": [
+        {
+          "type": "command",
+          "command": "python3 \"${extensionPath}/hooks/guard.py\"",
+          "timeout": 10000
+        }
+      ]
+    }
+  ]
+}
